@@ -1,0 +1,5 @@
+.ipynb_checkpoints/
+backup_day1/
+data/processed/
+data/alerts/
+*.mp4
